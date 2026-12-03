@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "channel": "stable",
   "packageName": "com.example.habittracker.fieldjournal",
-  "versionName": "1.2.7",
-  "versionCode": 1020700,
-  "publishedAt": "2026-11-30T22:10:55Z",
+  "versionName": "1.2.8",
+  "versionCode": 1020800,
+  "publishedAt": "2026-12-03T04:56:14Z",
   "minimumAndroidSdk": 26,
   "requiredBackupSchemaVersion": 1,
-  "apkUrl": "https://github.com/Hello-WS117/HabitTracker-redesign/releases/download/v1.2.7/HabitTracker-v1.2.7.apk",
-  "apkSha256": "bfb8c55fca4f718df4542ed454dd50fdd7703f73addec6832003c140846bb915",
-  "apkSizeBytes": 13790965,
+  "apkUrl": "https://github.com/Hello-WS117/HabitTracker-redesign/releases/download/v1.2.8/HabitTracker-v1.2.8.apk",
+  "apkSha256": "7d3cbf9c6cf503b2248b9c94f13636b67355b7236765e04bcb7851b60e46eb38",
+  "apkSizeBytes": 13807345,
   "signerCertificateSha256": "023898cfdfe985cebd795bed6a1405dfe2f05b2cc523a4e7a7d4d332bf70d56a",
-  "releaseNotes": "Pushing a routine session now postpones its phase review and automatic transition. Review prompts and progress stay aligned; Undo reverses canceled delays. Includes workout checkbox preservation, blocking recovery warnings, and automatic rest days. Existing history and backups are preserved."
+  "releaseNotes": "Bulk phases and Edit routine now offer direct full-clipboard paste with a character count, bypassing keyboard paste suggestions. Empty or unreadable clipboard data leaves existing text untouched. Existing routines, history, and backups are preserved."
 }
