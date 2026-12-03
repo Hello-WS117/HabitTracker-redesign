@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "channel": "stable",
   "packageName": "com.example.habittracker.fieldjournal",
-  "versionName": "1.2.9",
-  "versionCode": 1020900,
-  "publishedAt": "2026-12-03T06:32:26Z",
+  "versionName": "1.2.10",
+  "versionCode": 1021000,
+  "publishedAt": "2026-12-03T07:48:24Z",
   "minimumAndroidSdk": 26,
   "requiredBackupSchemaVersion": 1,
-  "apkUrl": "https://github.com/Hello-WS117/HabitTracker-redesign/releases/download/v1.2.9/HabitTracker-v1.2.9.apk",
-  "apkSha256": "c88b53b6cbbf48f14fd8d940ece5b09a392ace2257b0f5996ef63aea53bd108b",
+  "apkUrl": "https://github.com/Hello-WS117/HabitTracker-redesign/releases/download/v1.2.10/HabitTracker-v1.2.10.apk",
+  "apkSha256": "893ecb1d34d70ced2a28e4c00f467dbd170951873b5a9b23e09d674d2045541e",
   "apkSizeBytes": 13807345,
   "signerCertificateSha256": "023898cfdfe985cebd795bed6a1405dfe2f05b2cc523a4e7a7d4d332bf70d56a",
-  "releaseNotes": "Import a plain UTF-8 .txt file directly in Bulk phases or Edit routine, bypassing phone clipboard limits. Files up to 1 MB are read without truncation; failed reads preserve existing input. Preview and Apply or Save remain required."
+  "releaseNotes": "Set position now lets you select a named workout or rest day within each phase and loop, while keeping numeric day adjustment. Bulk-phase AI instructions require descriptive day summaries with grouped exercises. Existing imports and recorded history are preserved."
 }
