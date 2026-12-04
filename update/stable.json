@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "channel": "stable",
   "packageName": "com.example.habittracker.fieldjournal",
-  "versionName": "1.2.11",
-  "versionCode": 1021100,
-  "publishedAt": "2026-12-03T17:59:44Z",
+  "versionName": "1.2.12",
+  "versionCode": 1021200,
+  "publishedAt": "2026-12-04T01:37:57Z",
   "minimumAndroidSdk": 26,
   "requiredBackupSchemaVersion": 1,
-  "apkUrl": "https://github.com/Hello-WS117/HabitTracker-redesign/releases/download/v1.2.11/HabitTracker-v1.2.11.apk",
-  "apkSha256": "98de1ac8fe4c74f9e11647465369c9d63f0d809b3ff0627e8151abfe290730a4",
-  "apkSizeBytes": 13807345,
+  "apkUrl": "https://github.com/Hello-WS117/HabitTracker-redesign/releases/download/v1.2.12/HabitTracker-v1.2.12.apk",
+  "apkSha256": "d690c70ebba339b648dd1117b591db64bcc7c2e451edc18af20fee512cee9a5b",
+  "apkSizeBytes": 13823729,
   "signerCertificateSha256": "023898cfdfe985cebd795bed6a1405dfe2f05b2cc523a4e7a7d4d332bf70d56a",
-  "releaseNotes": "Fixes phase day labels after Set position: selecting day five displays Day 5 on Today and Habits, not Day 4. Manual phases show the actual day beyond their minimum. Elapsed percentages, review dates and recorded history remain unchanged. No reimport needed."
+  "releaseNotes": "Set position now replaces pushed but untouched sessions, so Today switches to the chosen workout after a push. Sessions with saved work are kept and the dialog explains why. Habits cycle details show the current workout. History is preserved; no reimport needed."
 }
