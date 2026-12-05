@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "channel": "stable",
   "packageName": "com.example.habittracker.fieldjournal",
-  "versionName": "1.2.12",
-  "versionCode": 1021200,
-  "publishedAt": "2026-12-04T01:37:57Z",
+  "versionName": "1.2.13",
+  "versionCode": 1021300,
+  "publishedAt": "2026-12-05T18:48:42Z",
   "minimumAndroidSdk": 26,
   "requiredBackupSchemaVersion": 1,
-  "apkUrl": "https://github.com/Hello-WS117/HabitTracker-redesign/releases/download/v1.2.12/HabitTracker-v1.2.12.apk",
-  "apkSha256": "d690c70ebba339b648dd1117b591db64bcc7c2e451edc18af20fee512cee9a5b",
+  "apkUrl": "https://github.com/Hello-WS117/HabitTracker-redesign/releases/download/v1.2.13/HabitTracker-v1.2.13.apk",
+  "apkSha256": "0660dca858c0e70cd8df8f3eb0fdca51cd0ce714642f05b2d93f142b96cffa33",
   "apkSizeBytes": 13823729,
   "signerCertificateSha256": "023898cfdfe985cebd795bed6a1405dfe2f05b2cc523a4e7a7d4d332bf70d56a",
-  "releaseNotes": "Set position now replaces pushed but untouched sessions, so Today switches to the chosen workout after a push. Sessions with saved work are kept and the dialog explains why. Habits cycle details show the current workout. History is preserved; no reimport needed."
+  "releaseNotes": "Today cards for multi-phase routines now show the routine name (for example Workout 2.0) on top, with the current phase smaller underneath. Display-only; schedules, progress and history are unchanged."
 }
