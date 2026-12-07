@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "channel": "stable",
   "packageName": "com.example.habittracker.fieldjournal",
-  "versionName": "1.3.0",
-  "versionCode": 1030000,
-  "publishedAt": "2026-12-07T04:36:32Z",
+  "versionName": "1.3.1",
+  "versionCode": 1030100,
+  "publishedAt": "2026-12-07T06:15:03Z",
   "minimumAndroidSdk": 26,
   "requiredBackupSchemaVersion": 1,
-  "apkUrl": "https://github.com/Hello-WS117/HabitTracker-redesign/releases/download/v1.3.0/HabitTracker-v1.3.0.apk",
-  "apkSha256": "82046e3650552a6ea0d609c970f413eaced60f6603e5dc98379e3a5b6e4f77f7",
-  "apkSizeBytes": 13856497,
+  "apkUrl": "https://github.com/Hello-WS117/HabitTracker-redesign/releases/download/v1.3.1/HabitTracker-v1.3.1.apk",
+  "apkSha256": "ae393654a191895e60726d09453e749cd2ece4a5d1c0da0fd15705aa6fc17ed3",
+  "apkSizeBytes": 13872881,
   "signerCertificateSha256": "023898cfdfe985cebd795bed6a1405dfe2f05b2cc523a4e7a7d4d332bf70d56a",
-  "releaseNotes": "New: to-do lists on Today, one-off checklists such as Before vacation. Create one in Habits, paste items one per line, and check them off on Today. A finished list stays as Done until the day rolls over, then moves to Archived. To-do lists never count toward habit progress, stats, reminders or app blocking. This update upgrades the app's database; the updater makes a verified backup first."
+  "releaseNotes": "The calendar now shows bulk-imported routines under the routine name (for example Workout 2.0), with the phase smaller underneath, and one filter chip per routine instead of one per phase. Display-only; schedules, history and backups are unchanged."
 }
