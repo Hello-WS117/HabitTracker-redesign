@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "channel": "stable",
   "packageName": "com.example.habittracker.fieldjournal",
-  "versionName": "1.2.13",
-  "versionCode": 1021300,
-  "publishedAt": "2026-12-05T18:48:42Z",
+  "versionName": "1.3.0",
+  "versionCode": 1030000,
+  "publishedAt": "2026-12-07T04:36:32Z",
   "minimumAndroidSdk": 26,
   "requiredBackupSchemaVersion": 1,
-  "apkUrl": "https://github.com/Hello-WS117/HabitTracker-redesign/releases/download/v1.2.13/HabitTracker-v1.2.13.apk",
-  "apkSha256": "0660dca858c0e70cd8df8f3eb0fdca51cd0ce714642f05b2d93f142b96cffa33",
-  "apkSizeBytes": 13823729,
+  "apkUrl": "https://github.com/Hello-WS117/HabitTracker-redesign/releases/download/v1.3.0/HabitTracker-v1.3.0.apk",
+  "apkSha256": "82046e3650552a6ea0d609c970f413eaced60f6603e5dc98379e3a5b6e4f77f7",
+  "apkSizeBytes": 13856497,
   "signerCertificateSha256": "023898cfdfe985cebd795bed6a1405dfe2f05b2cc523a4e7a7d4d332bf70d56a",
-  "releaseNotes": "Today cards for multi-phase routines now show the routine name (for example Workout 2.0) on top, with the current phase smaller underneath. Display-only; schedules, progress and history are unchanged."
+  "releaseNotes": "New: to-do lists on Today, one-off checklists such as Before vacation. Create one in Habits, paste items one per line, and check them off on Today. A finished list stays as Done until the day rolls over, then moves to Archived. To-do lists never count toward habit progress, stats, reminders or app blocking. This update upgrades the app's database; the updater makes a verified backup first."
 }
